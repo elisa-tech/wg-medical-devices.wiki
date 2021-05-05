@@ -11,9 +11,9 @@ So mainly our goals are:
 
 ## Where to get started...
 The best way to start will be to follow our first footsteps to quickly catch up with us along the way. 
-To learn about STPA as an analysis method: http://psas.scripts.mit.edu/home/get_file.php?name=STPA_handbook.pdf
-What we learned so far about openAPS: https://docs.google.com/document/d/1Pkt9LOy3BGSdh1vkVvxSxpfDFFI1ZFqUY05R02E7OmU/edit#
-Our STPA spreadsheet: https://docs.google.com/spreadsheets/d/1vIKNM4hKV3FRt1w9BEt0t7bFgYYgivH3JUsuoe5RmTo/edit#gid=1480278397
+- To learn about STPA as an analysis method: http://psas.scripts.mit.edu/home/get_file.php?name=STPA_handbook.pdf
+- What we learned so far about openAPS: https://docs.google.com/document/d/1Pkt9LOy3BGSdh1vkVvxSxpfDFFI1ZFqUY05R02E7OmU/edit#
+- Our STPA spreadsheet: https://docs.google.com/spreadsheets/d/1vIKNM4hKV3FRt1w9BEt0t7bFgYYgivH3JUsuoe5RmTo/edit#gid=1480278397
 
 
 
