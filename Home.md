@@ -6,7 +6,7 @@ So mainly our goals are:
 - Analysing an actual use case of Linux used in a safety critical device to identify how it is exactly used (and use this as a starting point of qualification)
 - Identification of kernel components used by the analysed medical system
 - Create input that the architecture work group could use for their work
-- Identify already existing methods or standards that allow the integration of pre-existing open source software into safety critical medical devices (SOUP approach acc. to IEC62304)
+- Identify already existing methods or standards that allow the integration of pre-existing open source software into safety critical medical devices ([SOUP approach acc. to IEC62304](https://github.com/elisa-tech/wg-medical-devices/blob/main/62304-soup/main.md))
 
 This working group started as a domain independent group for the analysis of the linux-in-an-embedded-safety-critical-system use case, but with starting the analysis of open source ventilators, the group was re-named to "Medical Devices".
 
@@ -20,6 +20,7 @@ The best way to start will be to follow our first footsteps to quickly catch up 
 - Our STPA analysis spreadsheet: [work in progress - openAPS STPA analysis](https://docs.google.com/spreadsheets/d/1vIKNM4hKV3FRt1w9BEt0t7bFgYYgivH3JUsuoe5RmTo/edit#gid=1480278397)
 - The current evaluation of open source ventilators. [Ventilator spreadsheet](https://docs.google.com/spreadsheets/d/1Nk9aFv6OBX8IEf7GAb7KS6DTdL1Ci9fzAhISArwfVoI/edit#gid=0)
 - What we are currently up to: [Minutes of Meeting](https://docs.google.com/document/d/1WAee08nbjvKJ1mJQXKnaaKr_-ucUhwtJ70IRsYnHeEY/edit#heading=h.8q6c72sk3vzk)
+- openAPS in the context of IEC 62304: [Whitepaper of the analysis](https://github.com/elisa-tech/wg-medical-devices/blob/main/62304-soup/main.md)
 
 
 
