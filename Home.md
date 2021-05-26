@@ -46,7 +46,8 @@ The most needed support is currently needed at:
 
 ## Meet us!
 For everybody interested, we meet each Wednesday, 11:00am to 12:00pm (UTC-05:00) America/Chicago time.
-Contact us at https://lists.elisa.tech/g/medical-devices !
+
+Contact us at https://lists.elisa.tech/g/medical-devices 
 
 
 [References](https://github.com/elisa-tech/wg-medical-devices/wiki/References)
